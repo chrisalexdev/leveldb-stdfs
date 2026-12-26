@@ -1,0 +1,9 @@
+usr/include/*
+usr/lib/*/libleveldb.so
+usr/lib/*/cmake/*
+db usr/share/leveldb-stdfs/
+table usr/share/leveldb-stdfs/
+util usr/share/leveldb-stdfs/
+port usr/share/leveldb-stdfs/
+include usr/share/leveldb-stdfs/
+

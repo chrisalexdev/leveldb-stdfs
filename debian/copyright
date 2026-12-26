@@ -1,0 +1,20 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: leveldb-stdfs
+Upstream-Contact: kbinani <kbinani.bt@gmail.com>
+Source: https://github.com/kbinani/leveldb-stdfs
+
+Files: *
+Copyright: 2011-2017 The LevelDB Authors, Mojang AB, 2023 kbinani <kbinani.bt@gmail.com>
+License: BSD-3-Clause
+
+Files: debian/*
+Copyright: 2026 chrisalex82 <pro.chrisalex@gmail.com>
+License: GPL-3.0+
+
+License: BSD-3-Clause
+ On Debian systems, the full text of the BSD-3-Clause license
+ can be found in `/usr/share/common-licenses/BSD'.
+
+License: GPL-3.0+
+ On Debian systems, the full text of the GNU General Public License
+ version 3 can be found in `/usr/share/common-licenses/GPL-3'.

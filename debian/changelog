@@ -1,0 +1,25 @@
+leveldb-stdfs (1.23.0-4) noble; urgency=medium
+
+  * Install libleveldb.so into /usr/lib/<arch>/leveldb-stdfs/ with ld.so.conf.d
+    to avoid file collisions with system libleveldb1d.
+
+ -- chrisalex82 <pro.chrisalex@gmail.com>  Sun, 27 Dec 2026 00:35:00 +0100
+
+leveldb-stdfs (1.23.0-3) noble; urgency=medium
+
+  * Build shared library libleveldb.so (libleveldb-stdfs0 + libleveldb-stdfs-dev).
+
+ -- chrisalex82 <pro.chrisalex@gmail.com>  Sat, 26 Dec 2026 23:05:00 +0100
+
+leveldb-stdfs (1.23.0-2) noble; urgency=medium
+
+  * Export internal db/, table/, util/, and port/ headers for je2be-core.
+
+ -- chrisalex82 <pro.chrisalex@gmail.com>  Sat, 26 Dec 2026 06:18:00 +0100
+
+leveldb-stdfs (1.23.0-1) noble; urgency=medium
+
+  * initial omg this littel libs bro fuck me fr its 3 A M
+
+ -- chrisalex82 <pro.chrisalex@gmail.com>  Sat, 26 Dec 2026 03:47:00 +0100
+

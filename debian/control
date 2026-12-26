@@ -1,0 +1,27 @@
+Source: leveldb-stdfs
+Section: libs
+Priority: optional
+Maintainer: chrisalex82 <pro.chrisalex@gmail.com>
+Build-Depends: debhelper-compat (= 13),
+               cmake,
+               zlib1g-dev
+Standards-Version: 4.6.2
+Homepage: https://github.com/kbinani/leveldb-stdfs
+Rules-Requires-Root: no
+
+Package: libleveldb-stdfs0
+Architecture: any
+Multi-Arch: same
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: LevelDB fork with std::filesystem support (runtime shared library)
+ Shared library for kbinani's leveldb-stdfs fork used by je2be-core and mcview.
+
+Package: libleveldb-stdfs-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libleveldb-stdfs0 (= ${binary:Version}), ${misc:Depends}, zlib1g-dev, libzstd-dev
+Conflicts: libleveldb-dev
+Description: LevelDB fork with std::filesystem support (development files)
+ Headers and CMake/linker files for kbinani's leveldb-stdfs fork.
+
