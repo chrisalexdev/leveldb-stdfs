@@ -1,3 +1,2 @@
 usr/lib/*/leveldb-stdfs/libleveldb.so.*
 etc/ld.so.conf.d/leveldb-stdfs.conf
-
